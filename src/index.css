@@ -1,0 +1,416 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: #0a3028;
+    --forest-2: #0b2b24;
+    --forest-3: #0d3a30;
+    --accent: #8fd4b8;
+    --accent-soft: #6fbf9e;
+    --mint: #a8e6cf;
+    --mint-soft: #7dd9b0;
+    --warm-white: #f3ebdd;
+    --warm-white-dim: #c9d0c8;
+    --warm-white-muted: #7a8a7e;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--forest);
+    color: var(--warm-white);
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(143, 212, 184, 0.25);
+    color: var(--warm-white);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--forest);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(143, 212, 184, 0.2);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(143, 212, 184, 0.4);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .text-warm-white { color: var(--warm-white); }
+  .text-warm-white-dim { color: var(--warm-white-dim); }
+  .text-warm-white-muted { color: var(--warm-white-muted); }
+  .text-cyan { color: var(--accent); }
+  .text-cyan-soft { color: var(--accent-soft); }
+  .text-mint { color: var(--mint); }
+  .bg-navy { background-color: var(--forest); }
+  .bg-navy-2 { background-color: var(--forest-2); }
+  .bg-navy-3 { background-color: var(--forest-3); }
+
+  .letter-spacing-tight { letter-spacing: -0.04em; }
+  .letter-spacing-wide { letter-spacing: 0.15em; }
+  .letter-spacing-wider { letter-spacing: 0.3em; }
+  .letter-spacing-widest { letter-spacing: 0.5em; }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Reveal-on-scroll system */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  .reveal.reveal-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-fade {
+    opacity: 0;
+    transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-fade.reveal-in {
+    opacity: 1;
+  }
+
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-left.reveal-in {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-right.reveal-in {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .reveal-scale {
+    opacity: 0;
+    transform: scale(0.92);
+    transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-scale.reveal-in {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /* ===== Boomerang-style background doodle animations =====
+     Each animation moves in one direction, decelerates, reverses smoothly,
+     and returns along a slightly different path — seamless loop, no snap. */
+
+  /* DNA helix: gentle left ↔ right curved motion */
+  @keyframes boom-dna {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(30px, -10px) rotate(2deg); }
+    50%  { transform: translate(50px, 5px) rotate(0deg); }
+    75%  { transform: translate(20px, 12px) rotate(-2deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Cell: slow diagonal ↗ ↙ movement */
+  @keyframes boom-cell {
+    0%   { transform: translate(0, 0); }
+    30%  { transform: translate(35px, -25px); }
+    50%  { transform: translate(45px, -15px); }
+    70%  { transform: translate(20px, 15px); }
+    100% { transform: translate(0, 0); }
+  }
+
+  /* Chromosome: subtle vertical ↕ movement */
+  @keyframes boom-chromosome {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(-8px, -20px) rotate(3deg); }
+    50%  { transform: translate(5px, -30px) rotate(0deg); }
+    75%  { transform: translate(10px, -15px) rotate(-3deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Molecule: curved side-to-side motion */
+  @keyframes boom-molecule {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(25px, 8px) rotate(-5deg); }
+    50%  { transform: translate(40px, -5px) rotate(0deg); }
+    75%  { transform: translate(15px, -12px) rotate(5deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Chemical structure: slight rotation + boomerang drift */
+  @keyframes boom-chemical {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(15px, -18px) rotate(15deg); }
+    50%  { transform: translate(25px, -8px) rotate(25deg); }
+    75%  { transform: translate(10px, 12px) rotate(10deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Microscopy circles: slow circular/arc-like movement */
+  @keyframes boom-microscopy {
+    0%   { transform: translate(0, 0) scale(1); }
+    25%  { transform: translate(20px, -15px) scale(1.05); }
+    50%  { transform: translate(30px, 5px) scale(1.08); }
+    75%  { transform: translate(10px, 18px) scale(1.03); }
+    100% { transform: translate(0, 0) scale(1); }
+  }
+
+  /* Protein: gentle horizontal sway with slight vertical */
+  @keyframes boom-protein {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    33%  { transform: translate(-22px, 10px) rotate(-4deg); }
+    66%  { transform: translate(18px, -8px) rotate(3deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Nucleotide sequence: subtle drift + fade */
+  @keyframes boom-nucleotide {
+    0%, 100% { transform: translate(0, 0); opacity: 0.12; }
+    50%      { transform: translate(15px, -10px); opacity: 0.18; }
+  }
+
+  /* Amino acid: tiny drift with slight rotation */
+  @keyframes boom-amino {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    30%  { transform: translate(12px, -8px) rotate(8deg); }
+    60%  { transform: translate(18px, 5px) rotate(12deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Gene symbol / plasmid: slow circular path */
+  @keyframes boom-gene {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    25%  { transform: translate(-15px, 12px) rotate(-8deg); }
+    50%  { transform: translate(-22px, -5px) rotate(-12deg); }
+    75%  { transform: translate(-8px, -15px) rotate(-5deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Base-pair diagram: gentle vertical bob */
+  @keyframes boom-basepair {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    50%  { transform: translate(8px, 15px) rotate(3deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+  }
+
+  /* Cell membrane: slow horizontal drift with wobble */
+  @keyframes boom-membrane {
+    0%   { transform: translate(0, 0) scale(1); }
+    33%  { transform: translate(20px, -10px) scale(1.03); }
+    66%  { transform: translate(10px, 8px) scale(0.98); }
+    100% { transform: translate(0, 0) scale(1); }
+  }
+
+  /* Protein beta-sheet: subtle sway */
+  @keyframes boom-betasheet {
+    0%   { transform: translate(0, 0) skewX(0deg); }
+    50%  { transform: translate(-12px, 6px) skewX(2deg); }
+    100% { transform: translate(0, 0) skewX(0deg); }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.55; }
+  }
+
+  @keyframes grid-drift {
+    0% { background-position: 0 0; }
+    100% { background-position: 60px 60px; }
+  }
+
+  @keyframes scan-line {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+  }
+
+  @keyframes nucleotide-pulse {
+    0%, 100% { opacity: 0.12; transform: scale(1); }
+    50% { opacity: 0.3; transform: scale(1.2); }
+  }
+
+  /* Animation utility classes — all ease-in-out for smooth boomerang reversal */
+  .animate-boom-dna         { animation: boom-dna 18s ease-in-out infinite; }
+  .animate-boom-cell        { animation: boom-cell 22s ease-in-out infinite; }
+  .animate-boom-chromosome  { animation: boom-chromosome 16s ease-in-out infinite; }
+  .animate-boom-molecule    { animation: boom-molecule 20s ease-in-out infinite; }
+  .animate-boom-chemical    { animation: boom-chemical 24s ease-in-out infinite; }
+  .animate-boom-microscopy  { animation: boom-microscopy 26s ease-in-out infinite; }
+  .animate-boom-protein     { animation: boom-protein 19s ease-in-out infinite; }
+  .animate-boom-nucleotide  { animation: boom-nucleotide 15s ease-in-out infinite; }
+  .animate-boom-amino       { animation: boom-amino 17s ease-in-out infinite; }
+  .animate-boom-gene        { animation: boom-gene 23s ease-in-out infinite; }
+  .animate-boom-basepair    { animation: boom-basepair 14s ease-in-out infinite; }
+  .animate-boom-membrane    { animation: boom-membrane 21s ease-in-out infinite; }
+  .animate-boom-betasheet   { animation: boom-betasheet 19s ease-in-out infinite; }
+
+  .animate-grid-drift {
+    animation: grid-drift 30s linear infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 5s ease-in-out infinite;
+  }
+
+  .animate-nucleotide-pulse {
+    animation: nucleotide-pulse 6s ease-in-out infinite;
+  }
+
+  .animate-scan-line {
+    animation: scan-line 8s linear infinite;
+  }
+
+  /* Text reveal animation for headings */
+  .text-reveal {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+  }
+  .text-reveal-inner {
+    display: inline-block;
+    transform: translateY(100%);
+    transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .text-reveal.reveal-in .text-reveal-inner {
+    transform: translateY(0);
+  }
+
+  /* Parallax helper */
+  .parallax-img {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Image placeholder zoom on hover */
+  .img-zoom-container {
+    overflow: hidden;
+  }
+  .img-zoom-container img,
+  .img-zoom-container .placeholder-content {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .img-zoom-container:hover img,
+  .img-zoom-container:hover .placeholder-content {
+    transform: scale(1.05);
+  }
+
+  /* Hover lift — subtle float on headings, titles, cards, buttons */
+  .hover-lift {
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hover-lift:hover {
+    transform: translateY(-5px);
+  }
+
+  /* Subtle hover float for headings and interactive text */
+  .hover-float {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hover-float:hover {
+    transform: translateY(-2px);
+  }
+
+  /* Scientific grid background — muted green tones */
+  .sci-grid {
+    background-image:
+      linear-gradient(rgba(143, 212, 184, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(143, 212, 184, 0.035) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .sci-grid-dense {
+    background-image:
+      linear-gradient(rgba(143, 212, 184, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(143, 212, 184, 0.025) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .radial-glow {
+    background: radial-gradient(circle at center, rgba(143, 212, 184, 0.06) 0%, transparent 70%);
+  }
+
+  .radial-mint-glow {
+    background: radial-gradient(circle at center, rgba(168, 230, 207, 0.045) 0%, transparent 70%);
+  }
+
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--mint) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-warm {
+    background: linear-gradient(180deg, var(--warm-white) 0%, var(--warm-white-dim) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .border-cyan-faint {
+    border-color: rgba(143, 212, 184, 0.15);
+  }
+
+  .border-mint-faint {
+    border-color: rgba(168, 230, 207, 0.15);
+  }
+
+  .transition-smooth {
+    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .transition-slow {
+    transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .reveal-fade, .reveal-left, .reveal-right, .reveal-scale, .text-reveal-inner {
+      transition: none !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+    .animate-boom-dna, .animate-boom-cell, .animate-boom-chromosome, .animate-boom-molecule,
+    .animate-boom-chemical, .animate-boom-microscopy, .animate-boom-protein, .animate-boom-nucleotide,
+    .animate-boom-amino, .animate-boom-gene, .animate-boom-basepair, .animate-boom-membrane, .animate-boom-betasheet,
+    .animate-grid-drift, .animate-pulse-soft, .animate-nucleotide-pulse, .animate-scan-line {
+      animation: none !important;
+    }
+  }
+}
