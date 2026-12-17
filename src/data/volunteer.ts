@@ -42,27 +42,7 @@ export const volunteerItems: VolunteerItem[] = [
     number: '05',
     role: 'Graphic Design Intern',
     organization: 'VS Kart',
-    dates: '5 Jan 2026 – 4 Mar 2026',
+    dates: '1 Jun 2025 – 30 Jun 2025',
     description: 'Contributed to graphic design and visual communication work.',
-  },
-  {
-    number: '06',
-    role: 'Author — Growing Up and Losing; Be My Valentine',
-    organization: 'Anthology Contributions',
-    description: 'Author of two anthologies, both featured on Amazon.',
-  },
-  {
-    number: '07',
-    role: 'Co-author — Artificial Intelligence and Bioinformatics in Breast Cancer',
-    organization: 'Forthcoming Book Chapter · IIP Series',
-    description:
-      'Co-authored a chapter on machine-learning-based discovery of gene-expression biomarkers with Aaira Ahmed, Mansi Anand and Mantasha Khan. Submitted to IIP Series and undergoing revisions; publication is pending.',
-  },
-  {
-    number: '08',
-    role: 'Certifications',
-    organization: 'Professional Development',
-    description:
-      'GenAI-Powered Data Analytics Job Simulation (Tata Group); Technology Job Simulation (Deloitte); Artificial Intelligence (Wipro); Advances in Strategic Human Resource Management (NPTEL).',
   },
 ];
