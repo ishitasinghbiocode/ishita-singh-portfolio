@@ -31,6 +31,11 @@ export const projects: ProjectItem[] = [
     tags: ['Digital Health', 'Public Health', 'Under Development'],
     work: 'Conceptualised a Hindi- and English-language health-awareness platform with a curated library of trusted public-health information, guided health-claim checking, awareness quizzes and basic rule-based symptom guidance.',
     tools: ['Health Information Curation', 'Evidence-Based Resources', 'Bilingual Content'],
+    link: {
+      type: 'report',
+      url: 'https://vermillion-kitsune-8dfa91.netlify.app/',
+      label: 'VIEW LIVE PLATFORM',
+    },
   },
   {
     number: '03',
@@ -50,5 +55,10 @@ export const projects: ProjectItem[] = [
     tags: ['Machine Learning', 'Protein Analysis', 'Random Forest'],
     work: 'Explored machine-learning approaches for enzyme classification using protein information sourced from UniProt; constructed a Random Forest classifier using a 425-dimensional dataset, initially achieving 43.59% class-prediction accuracy.',
     tools: ['UniProt', 'Random Forest', 'Machine Learning'],
+    link: {
+      type: 'github',
+      url: 'https://github.com/ishitasinghbiocode/Protein_Function_Prediction',
+      label: 'VIEW ON GITHUB',
+    },
   },
 ];
