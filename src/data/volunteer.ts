@@ -1,4 +1,4 @@
-/** Leadership and additional profile information shown in the existing card layout. */
+/** Leadership, volunteering and additional experience data. */
 export interface VolunteerItem {
   number: string;
   role: string;
@@ -26,20 +26,40 @@ export const volunteerItems: VolunteerItem[] = [
   },
   {
     number: '03',
-    role: 'Author — Growing Up and Losing; Be My Valentine',
-    organization: 'Anthology Contributions',
-    description:
-      'Author of two anthologies, both featured on Amazon.',
+    role: 'Web Development Internship',
+    organization: 'IBM (PBEL)',
+    dates: '18 Jul 2025 – 3 Aug 2025',
+    description: 'Completed a web development internship through the IBM PBEL programme.',
   },
   {
     number: '04',
+    role: 'Generative AI Internship',
+    organization: 'IBM (PBEL)',
+    dates: '23 Jun 2025 – 23 Jul 2025',
+    description: 'Completed a Generative AI internship through the IBM PBEL programme.',
+  },
+  {
+    number: '05',
+    role: 'Graphic Design Intern',
+    organization: 'VS Kart',
+    dates: '5 Jan 2026 – 4 Mar 2026',
+    description: 'Contributed to graphic design and visual communication work.',
+  },
+  {
+    number: '06',
+    role: 'Author — Growing Up and Losing; Be My Valentine',
+    organization: 'Anthology Contributions',
+    description: 'Author of two anthologies, both featured on Amazon.',
+  },
+  {
+    number: '07',
     role: 'Co-author — Artificial Intelligence and Bioinformatics in Breast Cancer',
     organization: 'Forthcoming Book Chapter · IIP Series',
     description:
       'Co-authored a chapter on machine-learning-based discovery of gene-expression biomarkers with Aaira Ahmed, Mansi Anand and Mantasha Khan. Submitted to IIP Series and undergoing revisions; publication is pending.',
   },
   {
-    number: '05',
+    number: '08',
     role: 'Certifications',
     organization: 'Professional Development',
     description:
