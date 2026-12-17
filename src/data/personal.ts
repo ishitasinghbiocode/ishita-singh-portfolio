@@ -16,13 +16,13 @@ export const personalInfo = {
 
 /** About section text. */
 export const aboutText =
-  'Bioinformatics undergraduate at Dr. A.P.J. Abdul Kalam Technical University (AKTU), studying at Isabella Thoburn College of Professional Studies. Experienced in research exposure spanning computer-aided drug discovery, palaeobotanical science and palaeo-DNA bioinformatics. Interested in using biological databases and computational approaches to investigate scientific questions, with current learning in Python, R and SQL.';
+  'Bioinformatics undergraduate at Dr. A.P.J. Abdul Kalam Technical University (AKTU). Experienced in research exposure spanning computer-aided drug discovery, palaeobotanical science and palaeo-DNA bioinformatics. Interested in using biological databases and computational approaches to investigate scientific questions, with current learning in Python, R and SQL.';
 
 /** Education entries. */
 export const education = [
   {
     degree: 'Bachelor of Technology (B.Tech) — Bioinformatics',
-    institution: 'Dr. A.P.J. Abdul Kalam Technical University (AKTU) · Isabella Thoburn College of Professional Studies',
+    institution: 'Dr. A.P.J. Abdul Kalam Technical University (AKTU)',
     period: '2024–2028',
   },
 ];
