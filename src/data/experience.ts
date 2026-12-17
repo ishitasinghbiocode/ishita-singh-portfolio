@@ -1,4 +1,4 @@
-/** Experience / internship data — displayed in the existing experience timeline. */
+/** Research experience — shown in the existing experience timeline. */
 export interface ExperienceItem {
   organization: string;
   role: string;
@@ -25,32 +25,11 @@ export const experiences: ExperienceItem[] = [
       'Received training in fossil excavation, curation and analysis; explored Gondwana flora, Lower Gondwana and Permian seed fossils under supervision.',
   },
   {
-    organization: 'VS Kart',
-    role: 'Graphic Design Intern',
-    dates: '5 Jan 2026 – 4 Mar 2026',
-    description:
-      'Contributed to graphic design and visual communication work.',
-  },
-  {
     organization: 'CSIR–Indian Institute of Toxicology Research (CSIR-IITR), Lucknow',
     role: 'Project Intern — Computational Screening of Phytochemicals',
     dates: '1 Aug 2025 – 1 Sep 2025',
     mentor: 'Dr. R. Parthasarathi',
     description:
       'Explored computer-aided drug discovery using bio- and cheminformatics resources including PubChem, molecular docking, ADMET profiling and protein–ligand interaction analysis.',
-  },
-  {
-    organization: 'IBM (PBEL)',
-    role: 'Web Development Intern',
-    dates: '18 Jul 2025 – 3 Aug 2025',
-    description:
-      'Completed a web development internship through the IBM PBEL programme.',
-  },
-  {
-    organization: 'IBM (PBEL)',
-    role: 'Generative AI Intern',
-    dates: '23 Jun 2025 – 23 Jul 2025',
-    description:
-      'Completed a Generative AI internship through the IBM PBEL programme.',
   },
 ];
