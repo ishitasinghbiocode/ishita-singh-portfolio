@@ -6,19 +6,16 @@ import { EducationSection } from '@/components/sections/EducationSection';
 import { ExperienceSection } from '@/components/sections/ExperienceSection';
 import { ResearchSection } from '@/components/sections/ResearchSection';
 import { VolunteerSection } from '@/components/sections/VolunteerSection';
+import { PublicationsSection } from '@/components/sections/PublicationsSection';
+import { CertificationsSection } from '@/components/sections/CertificationsSection';
 import { SkillsSection } from '@/components/sections/SkillsSection';
 import { ContactSection } from '@/components/sections/ContactSection';
 
 function App() {
   return (
     <div className="relative min-h-screen bg-navy text-warm-white">
-      {/* Fixed environmental background */}
       <ScientificBackground />
-
-      {/* Navigation */}
       <Navigation />
-
-      {/* Content — z-10 to sit above background */}
       <main className="relative z-10">
         <IntroSection />
         <AboutSection />
@@ -26,6 +23,8 @@ function App() {
         <ExperienceSection />
         <ResearchSection />
         <VolunteerSection />
+        <PublicationsSection />
+        <CertificationsSection />
         <SkillsSection />
         <ContactSection />
       </main>
