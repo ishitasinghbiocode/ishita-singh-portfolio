@@ -6,7 +6,7 @@ export function VolunteerSection() {
   return (
     <section id="volunteer" className="relative py-24 md:py-32 px-6 lg:px-12 z-10">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="05" title="LEADERSHIP & ADDITIONAL EXPERIENCE" subtitle="Leadership roles, volunteering and additional professional experience." />
+        <SectionHeading index="06" title="VOLUNTEER AND LEADERSHIP EXPERIENCE" subtitle="Leadership roles, volunteering and student engagement." />
         <div className="mt-16 grid md:grid-cols-3 gap-8">
           {volunteerItems.map((item, i) => <VolunteerCard key={item.number} item={item} delay={i * 150} />)}
         </div>
