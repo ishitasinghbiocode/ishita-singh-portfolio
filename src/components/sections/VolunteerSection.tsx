@@ -8,8 +8,8 @@ export function VolunteerSection() {
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="05"
-          title="VOLUNTEERING & LEADERSHIP"
-          subtitle="Contributions beyond research — community, communication, and creative work."
+          title="LEADERSHIP & ADDITIONAL EXPERIENCE"
+          subtitle="Leadership, professional experience, publications and academic development."
         />
 
         <div className="mt-16 grid md:grid-cols-3 gap-8">
