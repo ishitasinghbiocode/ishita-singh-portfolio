@@ -1,4 +1,4 @@
-/** Experience / internship data — add new entries to this array to extend the timeline. */
+/** Experience / internship data — displayed in the existing experience timeline. */
 export interface ExperienceItem {
   organization: string;
   role: string;
@@ -9,41 +9,48 @@ export interface ExperienceItem {
 
 export const experiences: ExperienceItem[] = [
   {
-    organization: 'CSIR-IITR',
-    role: 'Project Intern',
-    dates: 'Aug 2025 – Sep 2025',
-    mentor: 'Dr. R. ParthaSarthy',
-    description:
-      'Worked on research-oriented scientific project activities and gained exposure to scientific research workflows.',
-  },
-  {
-    organization: 'IBM',
-    role: 'GenAI Intern',
-    dates: 'Jul 2025 – Aug 2025',
-    description:
-      'Explored generative AI through practical projects and applied AI workflows.',
-  },
-  {
-    organization: 'IBM',
-    role: 'Web Development Intern',
-    dates: 'Jan 2026 – Mar 2026',
-    description:
-      'Developed web applications using fundamental web technologies and gained practical web-development experience.',
-  },
-  {
-    organization: 'BSIP',
-    role: 'Summer Research Intern',
-    dates: 'Jun 2026 – Jul 2026',
-    mentor: 'Dr. Anju Saxena',
-    description:
-      'Worked with fossil plants using microscopy, morphological examination and morphometric techniques.',
-  },
-  {
-    organization: 'BSIP',
-    role: 'Bioinformatics Research Intern',
-    dates: 'Aug 2026 – Present',
+    organization: 'Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow',
+    role: 'Research Intern — Ancient DNA / Palaeopathogen Bioinformatics',
+    dates: '1 Sep 2026 – 16 Dec 2026',
     mentor: 'Dr. Niraj Rai',
     description:
-      'Applying bioinformatics approaches to biological data analysis.',
+      'Gained practical exposure to computational approaches in ancient DNA and palaeopathogen research, including FASTQ sequence-data handling and quality assessment, reference-based mapping concepts, ancient DNA damage patterns, authentication and downstream analysis.',
+  },
+  {
+    organization: 'Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow',
+    role: 'Summer Research Intern — Palaeobotany',
+    dates: '1 Jun 2026 – 15 Jul 2026',
+    mentor: 'Dr. Anju Saxena',
+    description:
+      'Received training in fossil excavation, curation and analysis; explored Gondwana flora, Lower Gondwana and Permian seed fossils under supervision.',
+  },
+  {
+    organization: 'VS Kart',
+    role: 'Graphic Design Intern',
+    dates: '5 Jan 2026 – 4 Mar 2026',
+    description:
+      'Contributed to graphic design and visual communication work.',
+  },
+  {
+    organization: 'CSIR–Indian Institute of Toxicology Research (CSIR-IITR), Lucknow',
+    role: 'Project Intern — Computational Screening of Phytochemicals',
+    dates: '1 Aug 2025 – 1 Sep 2025',
+    mentor: 'Dr. R. Parthasarathi',
+    description:
+      'Explored computer-aided drug discovery using bio- and cheminformatics resources including PubChem, molecular docking, ADMET profiling and protein–ligand interaction analysis.',
+  },
+  {
+    organization: 'IBM (PBEL)',
+    role: 'Web Development Intern',
+    dates: '18 Jul 2025 – 3 Aug 2025',
+    description:
+      'Completed a web development internship through the IBM PBEL programme.',
+  },
+  {
+    organization: 'IBM (PBEL)',
+    role: 'Generative AI Intern',
+    dates: '23 Jun 2025 – 23 Jul 2025',
+    description:
+      'Completed a Generative AI internship through the IBM PBEL programme.',
   },
 ];
