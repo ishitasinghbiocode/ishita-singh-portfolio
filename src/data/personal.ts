@@ -5,24 +5,24 @@ export const personalInfo = {
   tagline: 'Exploring biological questions through computation.',
   category: 'BIOINFORMATICS & COMPUTATIONAL RESEARCH',
   researchInterests: [
+    'Bioinformatics',
+    'Computational Biology',
     'Genomics',
     'Transcriptomics',
-    'Computational Biology',
-    'Bioinformatics',
-    'AI/ML',
-    'Drug Discovery',
+    'Ancient DNA Analysis',
+    'Computational Drug Discovery',
   ],
 };
 
 /** About section text. */
 export const aboutText =
-  'I am Ishita Singh, a B.Tech Bioinformatics student at Dr A.P.J. Abdul Kalam Technical University (AKTU). I am interested in applying computational approaches to biological questions, particularly genomics, transcriptomics, computational biology, bioinformatics, AI/ML and drug discovery.';
+  'Bioinformatics undergraduate at Dr. A.P.J. Abdul Kalam Technical University (AKTU), studying at Isabella Thoburn College of Professional Studies. Experienced in research exposure spanning computer-aided drug discovery, palaeobotanical science and palaeo-DNA bioinformatics. Interested in using biological databases and computational approaches to investigate scientific questions, with current learning in Python, R and SQL.';
 
 /** Education entries. */
 export const education = [
   {
-    degree: 'B.Tech — Bioinformatics (CSE)',
-    institution: 'Dr A.P.J. Abdul Kalam Technical University (AKTU)',
+    degree: 'Bachelor of Technology (B.Tech) — Bioinformatics',
+    institution: 'Dr. A.P.J. Abdul Kalam Technical University (AKTU) · Isabella Thoburn College of Professional Studies',
     period: '2024–2028',
   },
 ];
