@@ -4,6 +4,7 @@ import { IntroSection } from '@/components/sections/IntroSection';
 import { AboutSection } from '@/components/sections/AboutSection';
 import { EducationSection } from '@/components/sections/EducationSection';
 import { ExperienceSection } from '@/components/sections/ExperienceSection';
+import { AdditionalExperienceSection } from '@/components/sections/AdditionalExperienceSection';
 import { ResearchSection } from '@/components/sections/ResearchSection';
 import { VolunteerSection } from '@/components/sections/VolunteerSection';
 import { PublicationsSection } from '@/components/sections/PublicationsSection';
@@ -21,6 +22,7 @@ function App() {
         <AboutSection />
         <EducationSection />
         <ExperienceSection />
+        <AdditionalExperienceSection />
         <ResearchSection />
         <VolunteerSection />
         <PublicationsSection />
