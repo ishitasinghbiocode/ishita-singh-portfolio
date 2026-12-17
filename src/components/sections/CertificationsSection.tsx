@@ -6,7 +6,7 @@ export function CertificationsSection() {
   return (
     <section id="certifications" className="relative py-24 md:py-32 px-6 lg:px-12 z-10">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="07" title="CERTIFICATIONS" subtitle="Professional learning and industry-recognised job simulations." />
+        <SectionHeading index="08" title="CERTIFICATIONS" subtitle="Professional learning and industry-recognised job simulations." />
         <div className="mt-16 grid md:grid-cols-2 gap-8">
           {certifications.map((item, i) => <CertificationCard key={item.number} item={item} delay={i * 150} />)}
         </div>
