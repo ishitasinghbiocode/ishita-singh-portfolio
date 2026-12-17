@@ -6,7 +6,7 @@ export function PublicationsSection() {
   return (
     <section id="publications" className="relative py-24 md:py-32 px-6 lg:px-12 z-10">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="06" title="PUBLICATIONS" subtitle="Anthology contributions and forthcoming scholarly work." />
+        <SectionHeading index="07" title="PUBLICATIONS" subtitle="Anthology contributions and forthcoming scholarly work." />
         <div className="mt-16 grid md:grid-cols-3 gap-8">
           {publications.map((item, i) => <PublicationCard key={item.number} item={item} delay={i * 150} />)}
         </div>
