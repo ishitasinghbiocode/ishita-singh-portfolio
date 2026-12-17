@@ -24,22 +24,25 @@ export const volunteerItems: VolunteerItem[] = [
     description:
       'Contribute to organisational digital communication, content development, outreach and online engagement.',
   },
+];
+
+export const additionalExperienceItems: VolunteerItem[] = [
   {
-    number: '03',
+    number: '01',
     role: 'Web Development Internship',
     organization: 'IBM (PBEL)',
     dates: '18 Jul 2025 – 3 Aug 2025',
     description: 'Completed a web development internship through the IBM PBEL programme.',
   },
   {
-    number: '04',
+    number: '02',
     role: 'Generative AI Internship',
     organization: 'IBM (PBEL)',
     dates: '23 Jun 2025 – 23 Jul 2025',
     description: 'Completed a Generative AI internship through the IBM PBEL programme.',
   },
   {
-    number: '05',
+    number: '03',
     role: 'Graphic Design Intern',
     organization: 'VS Kart',
     dates: '1 Jun 2025 – 30 Jun 2025',
