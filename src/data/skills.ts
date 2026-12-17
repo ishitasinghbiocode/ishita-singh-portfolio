@@ -1,4 +1,4 @@
-/** Skills data — add new categories or skills to extend this section. */
+/** Skills data — grouped to reflect current learning and research exposure. */
 export interface SkillCategoryData {
   title: string;
   skills: string[];
@@ -6,29 +6,45 @@ export interface SkillCategoryData {
 
 export const skillCategories: SkillCategoryData[] = [
   {
-    title: 'PROGRAMMING',
-    skills: ['Python', 'C', 'C++', 'Perl', 'SQL'],
+    title: 'PROGRAMMING & DATA ANALYSIS',
+    skills: ['Python (Beginner)', 'R (Beginner)', 'SQL (Basic)'],
   },
   {
-    title: 'BIOINFORMATICS',
-    skills: ['Biological Databases', 'Molecular Docking', 'Drug Discovery', 'ADMET Analysis'],
-  },
-  {
-    title: 'TOOLS',
+    title: 'BIOINFORMATICS & COMPUTATIONAL BIOLOGY',
     skills: [
-      'R',
-      'TCGAbiolinks',
-      'DESeq2',
-      'AutoDock',
-      'AutoDock Vina',
-      'Discovery Studio',
-      'RCSB PDB',
-      'PubChem',
-      'ADMETlab',
+      'Biological Database Exploration',
+      'Gene-Expression Analysis',
+      'Protein / Enzyme Classification',
+      'Molecular Docking',
+      'ADMET Workflows',
     ],
   },
   {
-    title: 'DATABASES',
-    skills: ['MySQL', 'Microsoft Access'],
+    title: 'SEQUENCE ANALYSIS TOOLS',
+    skills: ['FastQC', 'BWA', 'SAMtools', 'AdapterRemoval', 'fastp', 'mapDamage'],
+  },
+  {
+    title: 'RESEARCH TOOLS & RESOURCES',
+    skills: [
+      'PubChem',
+      'UniProt',
+      'R / Bioconductor',
+      'AutoDock',
+      'AutoDock Vina',
+      'Discovery Studio',
+    ],
+  },
+  {
+    title: 'RESEARCH COMPETENCIES',
+    skills: [
+      'Scientific Literature Review',
+      'Research Documentation',
+      'Biological Data Interpretation',
+      'Scientific Writing',
+      'Analytical Thinking',
+      'Problem-Solving',
+      'Communication & Teamwork',
+      'Interdisciplinary Collaboration',
+    ],
   },
 ];
